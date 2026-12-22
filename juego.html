@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clic Con Todo · Caoz Con Todo</title>
+<meta name="claude:search" content="Clic Con Todo, el minijuego escondido del sitio de fans de Caoz Con Todo: un clicker en pixel art donde golpeas un cofre, contratas personajes de la campaña 1 y armas una party de nueve, de Machete a Paco Patatas y Gero. Al final sale un d20 dorado: más de 10 da un buff de la party y menos de 10 cobra oro. Humor de fans, no canon.">
+<meta name="description" content="Minijuego escondido de fans de Caoz Con Todo. No es canon.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a0706">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600..900&amp;family=Literata:ital,opsz,wght@0,7..72,400..700;1,16,400&amp;display=swap">
+<link rel="stylesheet" href="css/juego.css">
+</head>
+<body class="cc-pagina">
+<main class="cc" data-juego data-vista="mesa">
+
+  <header class="cc-barra">
+    <a class="cc-casa" href="index.html"><span aria-hidden="true">←</span> Salir</a>
+    <h1 class="cc-titulo">Clic Con Todo</h1>
+    <button type="button" class="cc-noticia" data-chisme>
+      <b>Chismecitos del Mar</b><span data-chisme-texto></span><i class="oculto"> (abrir el periódico)</i>
+    </button>
+    <p class="cc-mini"><span class="oculto">Oro: </span><span data-mini>0</span><span class="oculto" data-mini-leido></span> <small data-mini-ritmo aria-hidden="true"></small></p>
+    <button type="button" class="cc-icono" data-sonido aria-pressed="false" aria-label="Sonido"></button>
+  </header>
+
+  <section class="cc-mesa" aria-labelledby="cc-oro">
+    <div class="cc-marcador">
+      <h2 class="oculto" id="cc-oro">Tu oro</h2>
+      <button type="button" class="cc-gremio" data-renombrar>
+        <span data-nombre>Tu gremio</span><i aria-hidden="true">✎</i><span class="oculto">: cambiar el nombre del gremio</span>
+      </button>
+      <p class="cc-cuenta" data-cuenta aria-hidden="true">0</p>
+      <p class="cc-unidad" data-unidad aria-hidden="true">monedas de oro</p>
+      <p class="cc-ritmo" data-ritmo aria-hidden="true"></p>
+      <p class="oculto" data-cuenta-leida></p>
+    </div>
+    <div class="cc-lienzo">
+      <button type="button" class="cc-cofre" data-cofre data-etapa="0" aria-label="Golpear el cofre" aria-describedby="cc-pista">
+        <span class="c-halo" aria-hidden="true"></span>
+        <span class="c-sombra" aria-hidden="true"></span>
+        <span class="c-cuerpo" aria-hidden="true">
+          <i class="spr c-caja" data-caja></i>
+          <i class="spr c-tapa" data-tapa></i>
+          <span class="c-botin" data-botin-pop></span>
+          <span class="c-brillo"></span>
+        </span>
+      </button>
+      <p class="cc-letrero" data-letrero>El cofre bajo el puente</p>
+      <p class="cc-avance" aria-hidden="true"><i data-avance></i></p>
+      <p class="cc-pista" id="cc-pista" data-pista></p>
+      <p class="cc-ultimo" data-ultimo></p>
+    </div>
+    <div class="cc-muelle">
+      <ul class="cc-efectos" data-efectos aria-label="Efectos activos"></ul>
+      <div class="cc-mision" data-mision hidden></div>
+    </div>
+  </section>
+
+  <div class="cc-aire" data-aire><div class="cc-ocurre" data-ocurre></div></div>
+
+  <section class="cc-gremio-zona" aria-label="El gremio">
+    <div class="cc-pestanas" role="tablist" aria-label="El gremio">
+      <button type="button" role="tab" id="t-guarida" aria-controls="p-guarida" aria-selected="true" tabindex="0" data-grupo="gremio" data-tab="guarida">Guarida</button>
+      <button type="button" role="tab" id="t-chismes" aria-controls="p-chismes" aria-selected="false" tabindex="-1" data-grupo="gremio" data-tab="chismes">Chismes <span class="cc-globo" data-globo="chismes" hidden></span></button>
+      <button type="button" role="tab" id="t-logros" aria-controls="p-logros" aria-selected="false" tabindex="-1" data-grupo="gremio" data-tab="logros">Logros <span class="cc-globo" data-globo="logros" hidden></span></button>
+      <button type="button" role="tab" id="t-partida" aria-controls="p-partida" aria-selected="false" tabindex="-1" data-grupo="gremio" data-tab="partida">Partida</button>
+    </div>
+    <div class="cc-panel" role="tabpanel" id="p-guarida" aria-labelledby="t-guarida" tabindex="0" data-panel="guarida" data-grupo="gremio"></div>
+    <div class="cc-panel" role="tabpanel" id="p-chismes" aria-labelledby="t-chismes" tabindex="0" data-panel="chismes" data-grupo="gremio" hidden></div>
+    <div class="cc-panel" role="tabpanel" id="p-logros" aria-labelledby="t-logros" tabindex="0" data-panel="logros" data-grupo="gremio" hidden></div>
+    <div class="cc-panel" role="tabpanel" id="p-partida" aria-labelledby="t-partida" tabindex="0" data-panel="partida" data-grupo="gremio" hidden></div>
+  </section>
+
+  <section class="cc-tienda" aria-label="La tienda">
+    <div class="cc-pestanas" role="tablist" aria-label="La tienda">
+      <button type="button" role="tab" id="t-contratar" aria-controls="p-contratar" aria-selected="true" tabindex="0" data-grupo="tienda" data-tab="contratar">Contratar</button>
+      <button type="button" role="tab" id="t-party" aria-controls="p-party" aria-selected="false" tabindex="-1" data-grupo="tienda" data-tab="party">Party <span class="cc-globo punto" data-globo="party" hidden></span></button>
+      <button type="button" role="tab" id="t-mejoras" aria-controls="p-mejoras" aria-selected="false" tabindex="-1" data-grupo="tienda" data-tab="mejoras">Mejoras <span class="cc-globo" data-globo="mejoras" hidden></span></button>
+    </div>
+    <div class="cc-panel" role="tabpanel" id="p-contratar" aria-labelledby="t-contratar" tabindex="0" data-panel="contratar" data-grupo="tienda"></div>
+    <div class="cc-panel" role="tabpanel" id="p-party" aria-labelledby="t-party" tabindex="0" data-panel="party" data-grupo="tienda" hidden></div>
+    <div class="cc-panel" role="tabpanel" id="p-mejoras" aria-labelledby="t-mejoras" tabindex="0" data-panel="mejoras" data-grupo="tienda" hidden></div>
+  </section>
+
+  <nav class="cc-nav" aria-label="Secciones del juego">
+    <button type="button" data-ver="mesa" aria-pressed="true">Saquear</button>
+    <button type="button" data-ver="gremio" aria-pressed="false">Gremio<span class="cc-globo punto" data-globo-nav="gremio" hidden></span></button>
+    <button type="button" data-ver="tienda" aria-pressed="false">Tienda<span class="cc-globo punto" data-globo-nav="tienda" hidden></span></button>
+  </nav>
+
+  <div class="cc-avisos" data-avisos aria-label="Avisos"></div>
+  <div class="cc-tirada" data-tirada hidden></div>
+  <p class="oculto" data-voz role="status" aria-live="polite"></p>
+  <dialog class="cc-dialogo" data-dialogo aria-labelledby="cc-pregunta"></dialog>
+</main>
+<noscript><p class="cc-sinjs">Este juego necesita JavaScript. <a href="index.html">Volver al sitio</a>.</p></noscript>
+<script src="js/juego-textos.js"></script>
+<script src="js/juego-motor.js"></script>
+<script src="js/juego-sprites.js"></script>
+<script src="js/juego.js"></script>
+</body>
+</html>

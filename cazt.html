@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El cazt de Caoz Con Todo</title>
+<meta name="claude:search" content="Página del elenco de Caoz Con Todo: una ficha por persona con foto, apodo, comida, animal y hobbie favoritos y una curiosidad, para la mesa y el equipo detrás de cámara. Fichas oscuras con filete dorado y, arriba a la derecha, la foto de cada quien en un marco de oro que el texto rodea: las de la mesa, recortadas de las miniaturas del canal; la de Pitágoras, de otra foto más chica. Su foto es un botón: alguien toca desde adentro y abre una nota de auxilio escrita a mano en una hoja de cuaderno con cinta y un aro de café, encontrada debajo de la puerta del estudio de edición, con una barra de render atorada en 99 %; debajo de la hoja, en cursiva dorada, lo que se oye del otro lado de la puerta, y un botón para pasarle un café y otro para suscribirse al canal. Sobre negro ahumado con luz de fuego.">
+<meta name="description" content="Conoce al cazt de Caoz Con Todo: Gero, el Dungeon Master, la mesa de jugadores y el equipo detrás de cámara.">
+<meta property="og:title" content="El cazt de Caoz Con Todo">
+<meta property="og:description" content="Conoce al cazt de Caoz Con Todo: Gero, el Dungeon Master, la mesa de jugadores y el equipo detrás de cámara.">
+<meta name="theme-color" content="#0a0706">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cinzel:wght@600..900&family=Literata:ital,opsz,wght@0,7..72,400..700;1,16,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><img src="img/logo-placa.jpg" width="480" height="266" alt="Caoz Con Todo"></a>
+  <nav class="menu" aria-label="Principal">
+    <a href="index.html">Inicio</a><a href="cazt.html">El cazt</a><a href="personajes.html">Personajes</a><a href="quiz.html">Quiz</a><a href="mapa.html">Mapa</a>
+  </nav>
+  <a class="apoyo" data-apoyo href="#">¿Quieres apoyar?</a>
+</div></header>
+
+<main>
+<section class="cabecera">
+  <div class="wrap">
+    <h1>El cazt caótico</h1>
+    <p class="mute lema">Quién narra, quién juega y quién hace que todo se vea bien. Los datos favoritos, por llenar.</p>
+  </div>
+</section>
+<div class="veta" aria-hidden="true"></div>
+
+<section class="band lista">
+  <div class="wrap">
+    <div class="filtros" role="group" aria-label="Filtrar el cazt">
+      <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+      <button type="button" data-f="mesa" aria-pressed="false">La mesa</button>
+      <button type="button" data-f="backstage" aria-pressed="false">Backstage técnico</button>
+    </div>
+    <div class="fichas" id="fichas"></div>
+  </div>
+</section>
+
+<dialog class="auxilio" id="auxilio" aria-labelledby="auxilio-titulo" aria-describedby="auxilio-texto">
+  <form method="dialog" class="cerrar-form"><button class="cerrar" aria-label="Cerrar la nota">×</button></form>
+  <p class="hallazgo"><span>Encontrada debajo de la puerta del estudio de edición</span></p>
+  <div class="papel">
+    <h2 id="auxilio-titulo">¡Auxilio!</h2>
+    <div id="auxilio-texto">
+      <p>Llevo meses encerrado en el estudio editando Caoz Con Todo. Esto no es un meme: no veo la luz hace días.</p>
+      <p>Ya vi cada tirada de dado como cuarenta veces. Me sé todas las risas de memoria.</p>
+      <p>Me pasan leche por debajo de la puerta. Creo que es de Petunia.</p>
+      <p>Si las cámaras fallan, fue la magia del Domo. Yo no fui.</p>
+      <p>Si lees esto, suscríbete al canal: dicen que con suficientes suscriptores me abren.</p>
+      <p class="firma">— P.</p>
+    </div>
+    <p class="render"><span class="carga" aria-hidden="true"><i></i></span><span class="avance"><span>Renderizando… <b>99</b>&nbsp;%</span></span></p>
+  </div>
+  <p class="respuesta" aria-live="polite"><span><span>Del otro lado de la puerta se oye teclear.</span></span></p>
+  <div class="acciones">
+    <button class="btn" type="button" data-cafe>Pasarle un café por debajo de la puerta</button>
+    <a class="btn alt" data-link="youtube" href="#">Suscribirse para liberarlo</a>
+  </div>
+</dialog>
+</main>
+
+<footer class="pie">
+  <div class="cenefa" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="pie-marca"><a class="logo" href="index.html"><img src="img/logo-placa.jpg" width="480" height="266" alt="Caoz Con Todo" loading="lazy"></a><p class="mute">Actual play mexicano de D&amp;D.</p></div>
+    <div><h2>Explora</h2><a href="cazt.html">El cazt</a><a href="personajes.html">Personajes</a><a href="quiz.html">Quiz</a><a href="mapa.html">Mapa</a></div>
+    <div><h2>Síguenos</h2><a data-link="youtube" href="#">YouTube</a><a data-link="instagram" href="#">Instagram</a><a data-link="podcast" href="#">Pódcast</a><a data-apoyo href="#">Apoya el proyecto</a></div>
+  </div>
+</footer>
+
+<script src="js/datos.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/cazt.js"></script>
+</body>
+</html>

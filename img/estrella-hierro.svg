@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Estrella de púas de hierro, detrás del medallón del D20. Cuatro púas mayores y cuatro diagonales. -->
+  <g>
+    <path d="M62.6,53.8L28.9,28.9L53.8,62.6Z" fill="#4d3e35" stroke="#040201" stroke-width=".6" stroke-linejoin="round"/>
+    <path d="M66.2,62.6L91.1,28.9L57.4,53.8Z" fill="#261c17" stroke="#040201" stroke-width=".6" stroke-linejoin="round"/>
+    <path d="M57.4,66.2L91.1,91.1L66.2,57.4Z" fill="#100a07" stroke="#040201" stroke-width=".6" stroke-linejoin="round"/>
+    <path d="M53.8,57.4L28.9,91.1L62.6,66.2Z" fill="#261c17" stroke="#040201" stroke-width=".6" stroke-linejoin="round"/>
+    <path d="M60,60L60,2L49,49Z" fill="#8f7a6a"/>
+    <path d="M60,60L60,2L71,49Z" fill="#4d3e35"/>
+    <path d="M60,60L118,60L71,49Z" fill="#4d3e35"/>
+    <path d="M60,60L118,60L71,71Z" fill="#261c17"/>
+    <path d="M60,60L60,118L71,71Z" fill="#100a07"/>
+    <path d="M60,60L60,118L49,71Z" fill="#261c17"/>
+    <path d="M60,60L2,60L49,71Z" fill="#261c17"/>
+    <path d="M60,60L2,60L49,49Z" fill="#8f7a6a"/>
+    <path d="M60,2L71,49L118,60L71,71L60,118L49,71L2,60L49,49Z" fill="none" stroke="#040201" stroke-width=".8" stroke-linejoin="round"/>
+  </g>
+  <!-- filo de oro en las cuatro púas mayores -->
+  <path d="M60,2L71,49L118,60L71,71L60,118L49,71L2,60L49,49Z" fill="none" stroke="#c07a22" stroke-width=".9" stroke-linejoin="round" opacity=".75"/>
+</svg>

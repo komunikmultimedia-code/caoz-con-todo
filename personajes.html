@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personajes de Caoz Con Todo</title>
+<meta name="claude:search" content="Fichas de los personajes de la campaña 1 de Caoz Con Todo: protagonistas, aliados y villanos, con apodo, comida, animal y hobbie favoritos, una curiosidad y su destino oculto como spoiler. Se filtran por grupo y se pueden revelar los spoilers. Fichas oscuras con filete dorado y, arriba a la derecha, la imagen de cada personaje en un marco de oro que el texto rodea, recortada de las miniaturas de los episodios, de las ilustraciones pintadas que salen en ellos (Drantiago, Eric, Juan, Plup, Cornelius, Bob Carly, Monmart y el Mago del Domo) o, la de Machete, de una foto de su marioneta de fieltro verde con gafas de aviador; la de Petunia, una pintura hecha con IA de una vaca con cuernos, un casco abollado ensartado en un cuerno y una silla de montar; quien todavía no tiene imagen lleva un pendón de su color; los spoilers se ven como humo hasta tocarlos.">
+<meta name="description" content="Fichas de los personajes de Caoz Con Todo: Mohamed, Fender, Adreida, Rafaela, Talesyn, Paco Patatas, Machete, Thal y más.">
+<meta property="og:title" content="Personajes de Caoz Con Todo">
+<meta property="og:description" content="Fichas de los personajes de Caoz Con Todo: Mohamed, Fender, Adreida, Rafaela, Talesyn, Paco Patatas, Machete, Thal y más.">
+<meta name="theme-color" content="#0a0706">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600..900&family=Literata:ital,opsz,wght@0,7..72,400..700;1,16,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><img src="img/logo-placa.jpg" width="480" height="266" alt="Caoz Con Todo"></a>
+  <nav class="menu" aria-label="Principal">
+    <a href="index.html">Inicio</a><a href="cazt.html">El cazt</a><a href="personajes.html">Personajes</a><a href="quiz.html">Quiz</a><a href="mapa.html">Mapa</a>
+  </nav>
+  <a class="apoyo" data-apoyo href="#">¿Quieres apoyar?</a>
+</div></header>
+
+<main>
+<section class="cabecera">
+  <div class="wrap">
+    <h1>Personajes caóticos</h1>
+    <p class="mute lema">Héroes, aliados y villanos de la campaña 1 (temporadas 1 y 2).</p>
+  </div>
+</section>
+<div class="veta" aria-hidden="true"></div>
+
+<section class="band lista">
+  <div class="wrap">
+    <div class="filtros" role="group" aria-label="Filtrar personajes">
+      <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+      <button type="button" data-f="pj" aria-pressed="false">Protagonistas</button>
+      <button type="button" data-f="aliado" aria-pressed="false">Aliados</button>
+      <button type="button" data-f="villano" aria-pressed="false">Villanos</button>
+      <label><input type="checkbox" id="spoilers"> Mostrar spoilers</label>
+    </div>
+    <p class="aviso">Los destinos van borrosos: toca uno para verlo. Las imágenes salen de las miniaturas y del arte del show; quien todavía no tiene lleva su pendón.</p>
+    <div class="fichas" id="fichas"></div>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="cenefa" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="pie-marca"><a class="logo" href="index.html"><img src="img/logo-placa.jpg" width="480" height="266" alt="Caoz Con Todo" loading="lazy"></a><p class="mute">Actual play mexicano de D&amp;D.</p></div>
+    <div><h2>Explora</h2><a href="cazt.html">El cazt</a><a href="personajes.html">Personajes</a><a href="quiz.html">Quiz</a><a href="mapa.html">Mapa</a></div>
+    <div><h2>Síguenos</h2><a data-link="youtube" href="#">YouTube</a><a data-link="instagram" href="#">Instagram</a><a data-link="podcast" href="#">Pódcast</a><a data-apoyo href="#">Apoya el proyecto</a></div>
+  </div>
+</footer>
+
+<script src="js/datos.js"></script>
+<script src="js/comun.js"></script>
+<script src="js/personajes.js"></script>
+</body>
+</html>
