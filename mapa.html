@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mapa de Athelgard</title>
-<meta name="claude:search" content="Mapa provisional de Athelgard, el mundo de Caoz Con Todo: por ahora solo marca Valoria y Heartshaven, que al tocarlos muestran qué pasó ahí. Valoria abre una ventana con su memorial: en una placa de piedra, un botón por estatua (Eric con Machete al hombro, Mohamed, Juan y Talesyn) que muestra la suya en vertical, con nubes y aves que pasan por detrás y pétalos y flores que se mecen al frente; la de Eric y Machete es una imagen de referencia provisional y las demás esperan su imagen sobre un pedestal vacío. El mapa es un dibujo a pluma y tinta sepia sobre un pergamino viejo de bordes rotos, hecho con IA, en un marco oscuro con esquinas de hierro con púas: el Domo es un gran círculo que encierra montañas nevadas, Valoria, amurallada y partida por un río con muelles, y abajo a la izquierda Heartshaven en ruinas, entre bosques; arriba, dentro del círculo, el rótulo «El Domo», y los lugares van marcados con rombos dorados y rótulos en tinta; en pantallas anchas lo que pasó en cada lugar se lee al lado.">
-<meta name="description" content="Mapa de Athelgard, el mundo de Caoz Con Todo: el Domo, con Valoria y Heartshaven, y el memorial de los héroes de la campaña.">
-<meta property="og:title" content="Mapa de Athelgard">
-<meta property="og:description" content="Mapa de Athelgard, el mundo de Caoz Con Todo: el Domo, con Valoria y Heartshaven, y el memorial de los héroes de la campaña.">
+<title>Mapa de Athelgard: en construcción</title>
+<meta name="claude:search" content="Página de espera del mapa de Athelgard, el mundo de Caoz Con Todo. El mapa interactivo y el memorial de Valoria están en construcción y por ahora no se muestran. Trae el menú del sitio y dos botones de oro, para ver los personajes o volver al inicio. Se ve sobre piedra negra con luz de fuego, con el título dorado y una veta de lava.">
+<meta name="description" content="El mapa de Athelgard, el mundo de Caoz Con Todo, está en construcción.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Mapa de Athelgard: en construcción">
+<meta property="og:description" content="El mapa de Athelgard, el mundo de Caoz Con Todo, está en construcción.">
 <meta name="theme-color" content="#0a0706">
 <link rel="icon" href="img/favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,60 +20,41 @@
 <header class="top"><div class="wrap">
   <a class="logo" href="index.html"><img src="img/logo-placa.jpg" width="480" height="266" alt="Caoz Con Todo"></a>
   <nav class="menu" aria-label="Principal">
-    <a href="index.html">Inicio</a><a href="cazt.html">El cazt</a><a href="personajes.html">Personajes</a><a href="quiz.html">Quiz</a><a href="mapa.html">Mapa</a>
+    <a href="index.html">Inicio</a><a href="cazt.html">El cazt</a><a href="personajes.html">Personajes</a><a href="quiz.html">Quiz</a>
   </nav>
   <a class="apoyo" data-apoyo href="#">¿Quieres apoyar?</a>
 </div></header>
 
 <main>
+<!-- El mapa interactivo y el memorial están desactivados mientras se terminan. Su código (js/mapa.js), sus imágenes
+     (img/mapa-tinta.webp, img/estatuas/) y sus estilos siguen en el repositorio. Para reactivarlos se revierte el commit
+     «Desactivar el mapa interactivo mientras se termina»; los detalles están en el LEEME (README en el repositorio público). -->
 <section class="cabecera">
   <div class="wrap">
     <h1>Mapa de Athelgard</h1>
-    <p class="mute lema">Versión provisional: por ahora el mapa solo marca Valoria y Heartshaven, dentro del Domo. Toca Valoria para abrir su memorial, que trae spoilers de toda la campaña 1.</p>
+    <p class="mute lema">En construcción: el mapa volverá cuando esté listo.</p>
   </div>
 </section>
 <div class="veta" aria-hidden="true"></div>
 
-<section class="band lista">
-  <div class="wrap mapa-grid">
-    <div class="marco marco-mapa"><div class="mapa" id="mapa"></div></div>
-    <div class="mapa-info" id="mapa-info" aria-live="polite"><p class="mute">Toca un lugar del mapa.</p></div>
+<section class="band en-obra">
+  <div class="wrap">
+    <p>Mientras tanto, conoce a los héroes, aliados y villanos de la campaña 1.</p>
+    <div class="en-obra-botones"><a class="btn" href="personajes.html">Ver personajes</a><a class="btn alt" href="index.html">Volver al inicio</a></div>
   </div>
 </section>
-
-<dialog class="memorial" id="memorial" aria-labelledby="memorial-titulo">
-  <form method="dialog" class="cerrar-form"><button class="cerrar" aria-label="Cerrar el memorial">×</button></form>
-  <div class="memorial-cuerpo">
-    <div class="cabeza">
-      <p class="aviso-sp">Spoilers de toda la campaña 1</p>
-      <h2 id="memorial-titulo">Memorial de Valoria</h2>
-    </div>
-    <p class="texto">Los refugiados de Valoria fundaron un pueblo nuevo al otro lado del mar, el pueblo de Talia. Ahí está la estatua de Eric con Machete al hombro (T2E14), y en el epílogo se le suman las de los héroes que vencieron a Thal (T2E16). Esta placa recuerda a los que perdimos en el camino.</p>
-    <div class="placa">
-      <p id="placa-titulo">En memoria</p>
-      <div class="placa-botones" role="tablist" aria-labelledby="placa-titulo"></div>
-    </div>
-    <div class="escena" id="estatua-vista" role="tabpanel" tabindex="0">
-      <figure>
-        <div class="lienzo"><div class="estatua-img"></div><span class="prov" aria-hidden="true" hidden>Provisional</span></div>
-        <figcaption></figcaption>
-      </figure>
-    </div>
-  </div>
-</dialog>
 </main>
 
 <footer class="pie">
   <div class="cenefa" aria-hidden="true"></div>
   <div class="wrap">
     <div class="pie-marca"><a class="logo" href="index.html"><img src="img/logo-placa.jpg" width="480" height="266" alt="Caoz Con Todo" loading="lazy"></a><p class="mute">Actual play mexicano de D&amp;D.</p></div>
-    <div><h2>Explora</h2><a href="cazt.html">El cazt</a><a href="personajes.html">Personajes</a><a href="quiz.html">Quiz</a><a href="mapa.html">Mapa</a></div>
+    <div><h2>Explora</h2><a href="cazt.html">El cazt</a><a href="personajes.html">Personajes</a><a href="quiz.html">Quiz</a></div>
     <div><h2>Síguenos</h2><a data-link="youtube" href="#">YouTube</a><a data-link="instagram" href="#">Instagram</a><a data-link="podcast" href="#">Pódcast</a><a data-apoyo href="#">Apoya el proyecto</a></div>
   </div>
 </footer>
 
 <script src="js/datos.js"></script>
 <script src="js/comun.js"></script>
-<script src="js/mapa.js"></script>
 </body>
 </html>

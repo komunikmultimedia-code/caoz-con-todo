@@ -452,6 +452,15 @@ nav.menu a[aria-current]::after{opacity:1;transform:none;height:2px;background:l
   .acceso{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:18px;row-gap:4px;padding:22px 20px}
   .acceso .emblema{grid-row:1 / span 2;width:52px;height:52px;margin:0}
 }
+/* Mientras el mapa está en construcción quedan tres accesos: tres columnas y, a 760 px o menos, uno por renglón.
+   Si vuelve la cuarta tarjeta, la rejilla regresa sola a su diseño de cuatro. (Sin límite inferior en la primera
+   regla, para que ningún ancho fraccionario, con zoom, se quede entre dos consultas.) */
+.accesos:not(:has(> :nth-child(4))){grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:760px){
+  .accesos:not(:has(> :nth-child(4))){grid-template-columns:1fr}
+  .accesos:not(:has(> :nth-child(4))) .acceso{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:18px;row-gap:4px;padding:22px 20px}
+  .accesos:not(:has(> :nth-child(4))) .acceso .emblema{grid-row:1 / span 2;width:52px;height:52px;margin:0}
+}
 
 /* ---------- ¿Qué es? ---------- */
 #que-es{padding-top:clamp(24px,3vw,40px);background:
@@ -686,6 +695,14 @@ details.faq p{margin:0 0 20px;color:var(--tenue)}
 /* Por debajo de 360 px, junto al medallón, el sello se partía en cinco renglones y empujaba «Eres…» fuera de la primera
    pantalla. El medallón es adorno (aria-hidden): se quita y el sello queda en dos renglones. */
 @media (max-width:359px){.sello-fuego{display:none}}
+
+/* ---------- Mapa en construcción: mapa.html mientras el mapa interactivo está desactivado ---------- */
+/* La página es corta: el pie baja hasta el fondo de la pantalla en vez de dejar una franja debajo */
+body:has(> main > .en-obra){display:flex;flex-direction:column}
+body:has(> main > .en-obra) > main{flex:1 0 auto}
+.en-obra .wrap{display:flex;flex-direction:column;align-items:flex-start;gap:22px}
+.en-obra p{margin:0;font-size:19px;line-height:1.5;color:var(--tenue);max-width:56ch}
+.en-obra .en-obra-botones{display:flex;flex-wrap:wrap;gap:14px}
 
 /* ---------- Mapa ---------- */
 /* A 1000 px o más el panel de información va al lado del mapa (el mapa mide 610 px o más, con rótulos de 14 px
