@@ -1380,7 +1380,7 @@ T.historias['caoz3'] = 'Ya no hay vuelta. El d20 dorado rueda cuando quiere, las
 T.historias['todas'] = 'La guarida tiene todos sus pisos: una cucaracha soñadora que pasa chismes, un diablo de corbata, un caracol con cabañas, un dragón que te debe una y una armadura con casco de obra. Nadie se conoce y todos cobran. Hay junta, y tú presides.';
 T.historias['regreso'] = 'Vuelves después de mucho. En el Pacto, siete días sin mover tus puntos te mataban; aquí no aplica, porque el gremio siguió trabajando sin ti. Pasa el «Anteriormente», el DM retoma donde se quedó y te pone el oro enfrente. Nadie pasa lista.';
 T.historias['campana'] = 'Había una vez un mago, una princesa y un dragón. Ese cuento ya se contó. Este empieza con un gremio que tuvo tanto oro que lo dejó todo, menos la fama. El cofre, como siempre, está cerrado.';
-T.historias['epilogo'] = 'Unos meses después solo quedan leyendas: que unos volvieron a sus asuntos, que otros buscaron aventuras, que otros siguen juntos. En el pueblo de Talia, la estatua de Eric y Machete ya tiene compañía. Tu gremio dejó una moneda al pie de cada una. Búscalas en el memorial del mapa.';
+T.historias['epilogo'] = 'Unos meses después solo quedan leyendas: que unos volvieron a sus asuntos, que otros buscaron aventuras, que otros siguen juntos. En el pueblo de Talia, la estatua de Eric y Machete ya tiene compañía. Tu gremio dejó una moneda al pie de cada una.';
 
 window.CLIC_T = T;
 })();

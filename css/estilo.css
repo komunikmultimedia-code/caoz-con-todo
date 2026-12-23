@@ -250,7 +250,7 @@ nav.menu a[aria-current]::after{opacity:1;transform:none;height:2px;background:l
   nav.menu a:focus-visible{outline-offset:-3px}
 }
 @media (max-width:480px){
-  /* cabe en una fila; si el lector agranda el espaciado del texto, «Mapa» baja a un segundo renglón en vez de cortarse */
+  /* cabe en una fila; si el lector agranda el espaciado del texto, el último enlace baja a un segundo renglón en vez de cortarse */
   nav.menu{flex-wrap:wrap;justify-content:space-between;gap:0;margin-inline:-6px}
   nav.menu a{padding:0 6px;font-size:16px}
   nav.menu a::after{left:6px;right:6px}
@@ -443,7 +443,8 @@ nav.menu a[aria-current]::after{opacity:1;transform:none;height:2px;background:l
 .acceso:hover{color:var(--texto);transform:translateY(-4px);border-color:var(--filete-2)}
 .acceso:hover::after{opacity:1}
 .acceso .emblema{width:58px;height:58px;margin-bottom:12px;flex:none}
-.acceso h2{margin:0}
+/* con el texto muy agrandado, una palabra que no cabe se parte en vez de salirse de la tarjeta */
+.acceso h2{margin:0;max-width:100%;overflow-wrap:break-word}
 .acceso p{margin:0;color:var(--tenue);font-size:16.5px}
 @media (max-width:1080px){.accesos{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){
